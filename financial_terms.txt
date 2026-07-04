@@ -1,0 +1,10 @@
+Income|Money earned or received, such as wages, salary, tips, or gifts.|income = sum(all money received)|userSalary + userTips + userCommission + userOtherIncome
+Expenses|Money spent on needs, services, or payments.|expenses = sum(all payments made)|userRent + userFood + userTransport + userOtherExpenses
+Budget|A plan that shows expected income and expenses for a period of time.|budget_balance = income - expenses|userIncome - userExpenses
+Profit|Money made in a business after all costs and expenses are paid.|profit = revenue - costs|userRevenue - userCosts
+Gross Profit|Revenue minus the cost of goods sold (COGS).|Gross Profit = Revenue - COGS|10000 - 4000 = 6000
+Net Income|Residual income after all operating expenses, interest, and taxes are paid.|Net Income = Gross Profit - Operating Expenses|6000 - 2000 = 4000
+ROI|Return on Investment; measures the gain or loss generated relative to the amount invested.|ROI = (Gain - Cost) / Cost * 100|(5000 - 4000) / 4000 * 100 = 25%
+Cash Flow|The net amount of cash and cash-equivalents being transferred into and out of a business.|Cash Flow = Cash In - Cash Out|5000 - 3000 = 2000
+Gross Margin|A percentage representing the proportion of each dollar of revenue that the company retains as gross profit.|Gross Margin = (Gross Profit / Revenue) * 100|(6000 / 10000) * 100 = 60%
+Profit Margin|The percentage of revenue that remains as profit after all expenses are deducted.|Profit Margin = (Net Income / Revenue) * 100|(4000 / 10000) * 100 = 40%
